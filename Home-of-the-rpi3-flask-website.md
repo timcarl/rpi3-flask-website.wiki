@@ -38,4 +38,8 @@ A) Prepare the card by formatting it with formatter of your choice.<br>
 
 
 ### Windows users:<br>
-1. After the Raspbian Stretch ZIP file download is completed a FILE MANAGER window pops up showing the downloaded ZIP file as: <b>2018-11-13-raspbian-stretch-full.img.  You can see the Windows OS selects an <b>absolute path</b> defaulting to something like:   
+1. ZIP file download:<br>
+After the Raspbian Stretch 'ZIP' file has fully downloaded a 'file manager' window pops up showing the downloaded ZIP file as: <b>2018-11-13-raspbian-stretch-full.img</b>.<br>  
+The Windows operating system (I use here Windows 10) selects an <b>absolute path</b> defaulting to:  [UserName] > AppData > Local > Temp > 2018-11-13-raspbian-stretch-full.zip. <b>DON'T DO ANYTHING YET</b>.
+* Click the <b>'Extract'</b> menu button under the <b>'Compressed Folder Tools'</b>. _A popup window will open._
+* In the 'Extract to' window on the left scroll down and select(click-on) your "Desktop" directory folder to make things simple. Windows will automatically start extracting the file image to your Desktop. You should then see a folder on your desktop with text under it: <b>'2018-11-13...'</b><br>
