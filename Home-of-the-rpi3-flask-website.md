@@ -24,18 +24,18 @@ Let the FUN begin!<br>
 
 2) Micro-SD Card with Operating System.<br>
 You will need a [micro-SD card](https://www.amazon.com/SanDisk-Extreme-microSDHC-UHS-3-SDSQXAF-032G-GN6MA/dp/B06XWMQ81P/ref=sr_1_11?s=electronics&ie=UTF8&qid=1543857708&sr=1-11&keywords=micro+card+sd+card) . I recommend 32GB to 64GB.<br>
-You will also need a [card reader](https://www.amazon.com/gp/product/B01ARAH6O0/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1). There are many types available.<br>
+You will also need a [card reader](https://www.amazon.com/gp/product/B01ARAH6O0/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1). There are many brands available.<br>
 A) Prepare the card by formatting it with formatter of your choice.<br>
    *  [SD Association](https://www.sdcard.org/downloads/formatter_4/index.html ) Memory Card Formatter for both Mac and Window users.
    * [Etcher ](https://www.balena.io/etcher/) is cross-platform. Open Source. Clean/Sharp UI.<br>
 
 3) You can download [Raspbian Stretch](https://www.raspberrypi.org/downloads/raspbian/) here. I always select the ZIP file.<br>
-a) For <b>Windows and MAC</b> users: Download Raspbian Stretch. By default it will be saved in your Documents folder.<br>
-
-   
-
-
+* For <b>Windows and MAC</b> users: Download Raspbian Stretch. By default it will be saved in your Documents folder.<br><br>
+### MAC users:<br>
+1. When the download of the Stretch OS has finished from the Web, you'll have a pop-up window appear where you have a choice to either save it, or open it with a chosen form of software. Choose the 'Save' radio-button. This will save the download ZIP file to your Downloads directory. It should like this: <b>2018-11-13-raspbian-stretch-full.img</b> 
 
 
 
 
+### Windows users:<br>
+1. After the Raspbian Stretch ZIP file download is completed a FILE MANAGER window pops up showing the downloaded ZIP file as: <b>2018-11-13-raspbian-stretch-full.img.  You can see the Windows OS selects an <b>absolute path</b> defaulting to something like:   
