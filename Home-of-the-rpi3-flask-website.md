@@ -24,18 +24,19 @@ Grab a coffee, tea, or IPA of choice.
 
 ## How-to load the Raspbian Stretch file image on a newly formatted microSD Card:<br> 
 
-In short, in the following section we will download a 'fresh' Raspbian Stretch file image and write it onto a newly formatted microSD card. (It is always a good idea to start a project with a fresh install. It helps minimize troubleshooting issue that might occur latter on).<br>
+In brief, in the following section I will explain how to download a 'fresh' Raspbian Stretch file image and write it onto a newly formatted microSD card. (It is always a good idea to start a Project with a fresh install. It will help to minimize hiccups. Okay, the troubleshooting.).<br>
 Yes... you can multi-task!<br>
-So, we want to...(not in this order necessarily)<br>
+So, we want to... and, not necessarily in this order, perform the following tasks;<br>
 1. Download the Raspbian Stretch Zip file. <br>
 You can download [Raspbian Stretch](https://www.raspberrypi.org/downloads/raspbian/) here. (I always select the ZIP file).<br>
-2. Extract(unzip) the Raspbian image 'Zip' file onto your computer.
-I'll show how to on both Windows and MACs below.
-3. Format a microSD Card.
-4. Transfer (write) the newly (so-called,"fresh") Raspbian Stretch file image to the formatted microSD card.
+2. Extract(unzip) the Raspbian image '.zip' file onto your computer.<br>
+I'll show how to on both Windows and Mac OS below.
+3. Format a microSD Card.<br>
+4. Transfer (write) the newly (so-called,"fresh") Raspbian Stretch file image to the formatted microSD card.<br>
 BEST CHOICE and easiest is [Etcher](https://www.balena.io/etcher/)
 5. Plug the microSD card with the OS-ie (for my Australian friends) into the Raspberry Pi.
-6. Connect all the external hardware and Flip the ON switch. Boot it UP! <br>
+6. Connect all the external hardware.<br>
+7. Boot it UP! <br>
 
 ### Preparing the microSD Card:<br>
 You will need a [micro-SD card](https://www.amazon.com/SanDisk-Extreme-microSDHC-UHS-3-SDSQXAF-032G-GN6MA/dp/B06XWMQ81P/ref=sr_1_11?s=electronics&ie=UTF8&qid=1543857708&sr=1-11&keywords=micro+card+sd+card). (I recommend either 32GB to 64GB.)<br>
