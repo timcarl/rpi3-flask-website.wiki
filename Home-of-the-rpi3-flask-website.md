@@ -18,14 +18,28 @@ keyboard into a 4 USB port <b>Anker</b> hub which I then plug into the Atolla. I
 You have an open USB port for mouse || a wired mouse of your choice. [Check for RPi compatibility: Link [here](https://elinux.org/RPi_VerifiedPeripherals)]<br>
 Monitor of your choice with HDMI cable. I use this [monitor](https://www.amazon.com/BenQ-Zowie-inch-Gaming-Monitor/dp/B01H5KKRLO/ref=sr_1_2_sspa?s=electronics&ie=UTF8&qid=1543857313&sr=1-2-spons&keywords=benq+gaming+monitor&psc=1): lots of working space is nice to have. Just saying? <br>
 
-## Setting up your Raspberry Pi
+## Getting Things Set Up!
 Let the FUN begin!<br>
-1) Grab a coffee, tea, or IPA of choice.
+Grab a coffee, tea, or IPA of choice.
 
-2) Micro-SD Card with Operating System.<br>
+## How-to load the Raspbian Stretch file image on a newly formatted microSD Card:<br> 
+
+In short this is what we will be doing to get the operating system on a microSD card.<br>
+Yes... you can multi-task!<br>
+1. Download the Raspbian Stretch Zip file.
+2. Extract the Zip file
+3. Format a microSD Card
+4. Transfer (write) the newly (so-called,"fresh") Raspbian Stretch file image to the formatted microSD card.
+5. Plug the microSD card with the OS-ie (for my Australian friends) into the Raspberry Pi.
+6. Connect all the external hardware and Flip the ON switch. Boot it UP! <br>
+<br>
+### The microSD Card setup:<br>
 You will need a [micro-SD card](https://www.amazon.com/SanDisk-Extreme-microSDHC-UHS-3-SDSQXAF-032G-GN6MA/dp/B06XWMQ81P/ref=sr_1_11?s=electronics&ie=UTF8&qid=1543857708&sr=1-11&keywords=micro+card+sd+card) . I recommend 32GB to 64GB.<br>
-You will also need a [card reader](https://www.amazon.com/gp/product/B01ARAH6O0/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1). There are many brands available.<br>
-A) Prepare the card by formatting it with formatter of your choice.<br>
+You will also need a [card reader](https://www.amazon.com/gp/product/B01ARAH6O0/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1).<br>
+On a PC or laptop _you need a tool for writing_ the now extracted(unzipped) Raspbian file image to the newly formatted, SD card that is inserted in the card reader.<br> 
+* For Windows you can download the <b>Win32 Disk Imager</b> from Sourceforge [here](https://sourceforge.net/projects/win32diskimager/) or you can use <b>Etcher</b>.<br>
+* On a MAC, you have the terminal which is easy enough.<br><br>
+Prepare the card by formatting it the SD card formatter of your choosing.<br>
    *  [SD Association](https://www.sdcard.org/downloads/formatter_4/index.html ) Memory Card Formatter for both Mac and Window users.
    * [Etcher ](https://www.balena.io/etcher/) is cross-platform. Open Source. Clean/Sharp UI.<br>
 
@@ -40,6 +54,6 @@ A) Prepare the card by formatting it with formatter of your choice.<br>
 ### Windows users:<br>
 1. ZIP file download:<br>
 After the Raspbian Stretch 'ZIP' file has fully downloaded a 'file manager' window pops up showing the downloaded ZIP file as: <b>2018-11-13-raspbian-stretch-full.img</b>.<br>  
-The Windows operating system (I use here Windows 10) selects an <b>absolute path</b> defaulting to:  [UserName] > AppData > Local > Temp > 2018-11-13-raspbian-stretch-full.zip. <b>DON'T DO ANYTHING YET</b>.
+The Windows operating system (I use here Windows 10) selects an <b>absolute path</b> defaulting to:  [UserName] > AppData > Local > Temp > 2018-11-13-raspbian-stretch-full.zip. <br><b>DON'T DO ANYTHING YET</b>.
 * Click the <b>'Extract'</b> menu button under the <b>'Compressed Folder Tools'</b>. _A popup window will open._
 * In the 'Extract to' window on the left scroll down and select(click-on) your "Desktop" directory folder to make things simple. Windows will automatically start extracting the file image to your Desktop. You should then see a folder on your desktop with text under it: <b>'2018-11-13...'</b><br>
