@@ -32,13 +32,14 @@ Yes... you can multi-task!<br>
 4. Transfer (write) the newly (so-called,"fresh") Raspbian Stretch file image to the formatted microSD card.
 5. Plug the microSD card with the OS-ie (for my Australian friends) into the Raspberry Pi.
 6. Connect all the external hardware and Flip the ON switch. Boot it UP! <br>
-<br>
+
 ### The microSD Card setup:<br>
-You will need a [micro-SD card](https://www.amazon.com/SanDisk-Extreme-microSDHC-UHS-3-SDSQXAF-032G-GN6MA/dp/B06XWMQ81P/ref=sr_1_11?s=electronics&ie=UTF8&qid=1543857708&sr=1-11&keywords=micro+card+sd+card) . I recommend 32GB to 64GB.<br>
-You will also need a [card reader](https://www.amazon.com/gp/product/B01ARAH6O0/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1).<br>
-On a PC or laptop _you need a tool for writing_ the now extracted(unzipped) Raspbian file image to the newly formatted, SD card that is inserted in the card reader.<br> 
+You will need a [micro-SD card](https://www.amazon.com/SanDisk-Extreme-microSDHC-UHS-3-SDSQXAF-032G-GN6MA/dp/B06XWMQ81P/ref=sr_1_11?s=electronics&ie=UTF8&qid=1543857708&sr=1-11&keywords=micro+card+sd+card). (I recommend 32GB to 64GB.)<br>
+You will need a [card reader](https://www.amazon.com/gp/product/B01ARAH6O0/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1).<br>
+You will also need an image-writing _tool_ on your PC or laptop. This tool(software) is used to transfer(write) the new Raspbian file image onto the formatted microSD card that is inserted in the card reader awaiting it's brain... thingy... stuff.<br> 
 * For Windows you can download the <b>Win32 Disk Imager</b> from Sourceforge [here](https://sourceforge.net/projects/win32diskimager/) or you can use <b>Etcher</b>.<br>
-* On a MAC, you have the terminal which is easy enough.<br><br>
+* On a MAC, you have the almighty <b>Terminal</b> which is easy enough. No need to fret, I'll help you out!<br><br>
+### Formatting the microSD card: <br>
 Prepare the card by formatting it the SD card formatter of your choosing.<br>
    *  [SD Association](https://www.sdcard.org/downloads/formatter_4/index.html ) Memory Card Formatter for both Mac and Window users.
    * [Etcher ](https://www.balena.io/etcher/) is cross-platform. Open Source. Clean/Sharp UI.<br>
