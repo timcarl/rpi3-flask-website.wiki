@@ -33,6 +33,7 @@ You can download [Raspbian Stretch](https://www.raspberrypi.org/downloads/raspbi
 I'll show how to on both Windows and MACs below.
 3. Format a microSD Card.
 4. Transfer (write) the newly (so-called,"fresh") Raspbian Stretch file image to the formatted microSD card.
+BEST CHOICE and easiest is [Etcher](https://www.balena.io/etcher/)
 5. Plug the microSD card with the OS-ie (for my Australian friends) into the Raspberry Pi.
 6. Connect all the external hardware and Flip the ON switch. Boot it UP! <br>
 
@@ -48,12 +49,17 @@ This tool(software) is used to transfer(write) the new Raspbian file image onto 
 I recommend the SD Association card formatter. It's very reliable. Does the job every time. With other formatters that I have used, I seem to get error messages popping up more often on read/write issues. (It's just me!)
 
    * WINDOW USERS: [SD Association](https://www.sdcard.org/downloads/formatter_4/index.html ) Memory Card Formatter for both Mac and Window users. <br>You can also open the Windows <b>File Manager</b> and select the Drive Letter for the USB device. (To make extra sure you are selecting the correct drive letter, just take out the micro-USB card from the card-reader, wait-a-second, or two.. or three, or more, and plug it back in, all the while watching the Drive Letter pop open in the File Manager. (P.S. you will not hurt anything)<br><br>
+[Etcher](https://www.balena.io/etcher/) is a card reader tool that works with Mac OS, Linux and Windows. It is the easiest to use. Does it all. Gets the job done. 
 * MAC USERS: <b>Disk Utility</b>.<br>
 Open the **Disk Utility** app by either using the 'Spotlight Search' tool located at the top-right corner of your computer display screen. It's the <b>magnifier icon</b>, OR from; Finder > Application > Utilities > Disk Utility.app.<br>
-1. After opening the Disk Utility plug in your card reader with the inserted microUSB card. You can also insert the microUSB card after inserting the card-reader. Plugging in the card reader will auto-generate an "External" sub-menu in the Disk Utility. Take notice of the 'Device: disk2sl' or whatever is displayed. You will need this later. Write it down.<br>
-Another way to check: click on the Apple-icon top-left, select 'About this Mac', select 'system report', then under the Hardware menu list look for and select the 'USB'. Look for your Storage Device. IT will show capacity, file system, mount point, and MOST IMPORTANTLY the BSD name: disk2s1, or similar.
+1) After opening the Disk Utility plug in your card reader with the inserted microUSB card. You can also insert the microUSB card after inserting the card-reader. Plugging in the card reader will auto-generate an "External" sub-menu in the Disk Utility. Take notice of the 'Device: disk2sl' or whatever is displayed. You will need this later. Write it down.<br>
+2) Another way to check for the USB device name is: 
+<br>click on the <b>Apple-icon,/b> top-left, select <b>'About this Mac'</b>, select </b>'system report'</b>, then under the **Hardware** menu list look for and select the '**USB**'. Look for your Storage Device. It will show capacity, file system, mount point, and MOST IMPORTANTLY the BSD name: disk2s1, or whatever shows up for you.<br>
+3) Another way is to use the Terminal. Open the terminal. Enter $ `df -h`, or $ `lsusb` on the command line and read there.  
 
-
+4) Format the Disk! Click on 'Erase' and select for the format MS-DOS(FAT32 /or FAT16).<br>
+The **RPi bootloader** has support for reading from _FAT filesystems_ and unable to boot from exFAT filesystem. <br>
+**If using a card 64GB or larger you need to reformat the card as FAT32.**
 
  
 
