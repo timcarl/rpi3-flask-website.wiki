@@ -6,11 +6,35 @@ Ethernet too. My desk is to far from our router that's in another part of the ho
 3) I have an <b>Atolla</b> USB3.0 charging HUB which I plug directly into the Pi3. I connect both a wired mouse and 
 keyboard into a 4 USB port <b>Anker</b> hub which I then plug into the Atolla. It reduces the need to use additional USB ports on the RPi3. <br>
 
-[Raspberry Pi](https://www.amazon.com/Raspberry-Pi-RASPBERRYPI3-MODB-1GB-Model-Motherboard/dp/B01CD5VC92/ref=sr_1_11?s=electronics&ie=UTF8&qid=1543855906&sr=1-11&keywords=raspberry+pi+3+b%2B)<br>
-[Atolla](https://www.amazon.com/gp/product/B01FO2QS0O/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1)<br>
-[Switch Cable for RPI3](https://www.amazon.com/gp/product/B077JYXZLL/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)
+
+### Hardware Used. (I do not make endorsements. Please make your own choices. This is just for ideas)<br>
+
+[Raspberry Pi B](https://www.amazon.com/Raspberry-Pi-RASPBERRYPI3-MODB-1GB-Model-Motherboard/dp/B01CD5VC92/ref=sr_1_11?s=electronics&ie=UTF8&qid=1543855906&sr=1-11&keywords=raspberry+pi+3+b%2B)<br>
+[RPi Power Supply (and switch)](https://www.amazon.com/Enokay-Supply-Raspberry-Charger-Adapter/dp/B01MZX466R/ref=sr_1_5?s=electronics&ie=UTF8&qid=1543856951&sr=1-5&keywords=raspberry+pi+power+cable)<br>
+[Atolla Powered USB HUB](https://www.amazon.com/gp/product/B01FO2QS0O/ref=oh_aui_detailpage_o08_s00?ie=UTF8&psc=1)<br>
+[Switch Cable for RPI3](https://www.amazon.com/gp/product/B077JYXZLL/ref=oh_aui_detailpage_o03_s00?ie=UTF8&psc=1)<br>
+[Anker 4 port USB HUB](https://www.amazon.com/Anker-4-Port-Macbook-Surface-Notebook/dp/B00XMD7KPU/ref=sr_1_4?s=electronics&ie=UTF8&qid=1543856113&sr=1-4&keywords=anker+usb)<b>
+<br>Dell (wired) Keyboard with apple-like key touch: [Dell Keyboard](https://www.amazon.com/Dell-Wired-Keyboard-KB216-580-ADMT/dp/B00ZYLMQH0/ref=sr_1_9?s=electronics&ie=UTF8&qid=1543856244&sr=1-9&keywords=dell+wired+mouse)<br>
+You have an open USB port for mouse || a wired mouse of your choice. [Check for RPi compatibility: Link [here](https://elinux.org/RPi_VerifiedPeripherals)]<br>
+Monitor of your choice with HDMI cable. I use this [monitor](https://www.amazon.com/BenQ-Zowie-inch-Gaming-Monitor/dp/B01H5KKRLO/ref=sr_1_2_sspa?s=electronics&ie=UTF8&qid=1543857313&sr=1-2-spons&keywords=benq+gaming+monitor&psc=1): lots of working space is nice to have. Just saying? <br>
 
 ## Setting up your Raspberry Pi
+Let the FUN begin!<br>
+1) Grab a coffee, tea, or IPA of choice.
+
+2) Micro-SD Card with Operating System.<br>
+You will need a [micro-SD card](https://www.amazon.com/SanDisk-Extreme-microSDHC-UHS-3-SDSQXAF-032G-GN6MA/dp/B06XWMQ81P/ref=sr_1_11?s=electronics&ie=UTF8&qid=1543857708&sr=1-11&keywords=micro+card+sd+card) . I recommend 32GB to 64GB.<br>
+You will also need a [card reader](https://www.amazon.com/gp/product/B01ARAH6O0/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1). There are many types available.<br>
+A) Prepare the card by formatting it with formatter of your choice.<br>
+   *  [SD Association](https://www.sdcard.org/downloads/formatter_4/index.html ) Memory Card Formatter for both Mac and Window users.
+   * [Etcher ](https://www.balena.io/etcher/) is cross-platform. Open Source. Clean/Sharp UI.<br>
+
+3) You can download [Raspbian Stretch](https://www.raspberrypi.org/downloads/raspbian/) here. I always select the ZIP file.<br>
+a) For <b>Windows and MAC</b> users: Download Raspbian Stretch. By default it will be saved in your Documents folder.<br>
+
+   
+
+
 
 
 
