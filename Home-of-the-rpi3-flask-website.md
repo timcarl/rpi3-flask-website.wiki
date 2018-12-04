@@ -66,11 +66,9 @@ Open the **Disk Utility** app by either using the 'Spotlight Search' tool locate
 **If using a card 64GB or larger you need to format the card as FAT32.**
 
  
-
+### Raspbian Stretch OS download.
 ### MAC users:<br>
-1. After the download of the Raspbian Stretch image file has finished you'll have a pop-up window appear where you have a choice to either <b>save</b> the file, or <b>open</b> it with your choice of available software. I always choose the 'Save' radio-button. This will save your downloaded ZIP file to your Downloads directory. It should like this: 2018-11-13-raspbian-stretch-full.<b>zip</b>. <br>
-Notice the .zip suffix at the end. (I know. For the awesome Noobies here)
-
+1. After the Raspbian Stretch OS file has completely downloaded a pop-up display window opens where you have a choice to either <b>save</b> the file, or <b>open</b> it with your choice of available software. I always choose to 'Save' the file. This will save the .ZIP file by default to your Downloads directory folder. Now, simply go find the downloaded image file with a (suffix: .full.img) and double-click it. Mac OS has built-in tools and will extract the zip file right there in the Downloads directory. You can then drag the unzipped file to wherever you want. I usually my working file out to the Desktop to make things easier and delete the downloaded zip file later</b>.<br>
 
 
 
