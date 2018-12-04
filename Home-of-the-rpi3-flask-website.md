@@ -55,14 +55,15 @@ I recommend the SD Association card formatter. It's very reliable. Does the job 
 *[Etcher](https://www.balena.io/etcher/) is a card reader tool that works with Mac OS, Linux and Windows. It is the easiest to use. Does it all. Gets the job done. 
 * MAC USERS: <b>Disk Utility</b>.<br>
 Open the **Disk Utility** app by either using the 'Spotlight Search' tool located at the top-right corner of your computer display screen. It's the <b>magnifier icon</b>, OR from; Finder > Application > Utilities > Disk Utility.app.<br>
-1) After opening the Disk Utility plug in your card reader with the inserted microUSB card. You can also insert the microUSB card after inserting the card-reader. Plugging in the card reader will auto-generate an "External" sub-menu in the Disk Utility. Take notice of the 'Device: disk2sl' or whatever is displayed. You will need this later. Write it down.<br>
+1) After opening the Disk Utility app plug your card reader into a USB port with an already inserted microUSB card. You can also insert the microUSB card _after inserting the card-reader_. Plugging in the card reader will auto-generate a pop-up window showing a sub-menu with an "External" section in the Disk Utility. It will show the plugged in microUSB card information. Take notice of the <b>'Device: disk2sl'</b> or whatever is displayed. You will need this later. Write it down.<br>
 2) Another way to check for the USB device name is: 
-<br>Click on the white <b>Apple-icon</b> at the top-left of the screen and select the <b>'About this Mac'</b>; then select </b>'System Report'</b>, then under the **Hardware** menu list look for and select the '**USB**'. Look for your Storage Device. It will show capacity, file system, mount point, and MOST IMPORTANTLY the <b>BSD</b> name: **disk2s1**, or where your device is located.<br>
+<br>Click on the white <b>Apple-icon</b> at the top-left of the screen and select the <b>'About this Mac'</b>; then select </b>'System Report'</b>, then under the **Hardware** menu list look for and select the '**USB**'. Look for your Storage Device. It will show capacity, file system, mount point, and MOST IMPORTANTLY the <b>BSD</b> name.<br> For example: the BSD name looks like this --> **disk2sl**. The word 'Device' is directly in front of it.<br> For example: <b>'Device: disk3sl'</b>.<br>
 3) Another approach is to use the Terminal. Open the terminal. Enter $ `df -h`, or $ `lsusb` on the command line and read from there.  
 
-4) Format the Disk! Click on 'Erase' and select for the format MS-DOS(FAT32 /or FAT16).<br>
-The **RPi bootloader** has support for reading from _FAT filesystems_ and unable to boot from exFAT filesystem. <br>
-**If using a card 64GB or larger you need to reformat the card as FAT32.**
+4) To format the microUSB card using the Disk Utility;<br>
+ Click the 'Erase' tab and select the format MS-DOS(FAT32 or FAT16).<br>
+* NOTE: The **RPi bootloader** has support for reading from _FAT filesystems_ and unable to boot from exFAT filesystem. <br>
+**If using a card 64GB or larger you need to format the card as FAT32.**
 
  
 
