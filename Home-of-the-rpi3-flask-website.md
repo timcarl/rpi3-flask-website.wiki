@@ -1,13 +1,13 @@
 # Welcome to the rpi3-flask-website wiki!
  For this project I am using the following hardware:<br>
 1) <b>Raspberry Pi 3</b><br>
-2) The <b>ALPHA</b> WiFi adapter: RTL8812au (Realtek) 802.11a/b/g/n/ac WLAN Adapter which needs to be configured on the Pi3 if using it. Although the RPi3 has builtin WIFI, I  like using the ALPHA for better signal. You can use
-Ethernet too. My desk is to far from our router that's in another part of the house. <br>
-3) I have an <b>Atolla</b> USB3.0 charging HUB which I plug directly into the Pi3. I connect both a wired mouse and 
-keyboard into a 4 USB port <b>Anker</b> hub which I then plug into the Atolla. It reduces the need to use additional USB ports on the RPi3. <br>
+2) The <b>ALPHA</b> WiFi adapter: RTL8812au (Realtek) 802.11a/b/g/n/ac WLAN Adapter which needs to be configured on the RPi3. The RPi3 has built-in WiFi. I  like using the ALPHA for stronger signal. You can also use
+Ethernet. My work environment is set up far from our home router that's in another part of the house.<br>
+3) I use an <b>Atolla</b> USB3.0 charging HUB which I plug directly into the Pi3. I connect both a wired mouse and 
+keyboard into a 4 USB port <b>Anker</b> hub which I then plug into the Atolla. It reduces the need for additional USB port access on the RPi3. <br>
 
 
-### Hardware Used. (I make NO endorsements. Please make your own choices. This is just for ideas)<br>
+### Hardware Used. (I make no endorsements. Make your own choices. This is just for ideas)<br>
 
 [Raspberry Pi B](https://www.amazon.com/Raspberry-Pi-RASPBERRYPI3-MODB-1GB-Model-Motherboard/dp/B01CD5VC92/ref=sr_1_11?s=electronics&ie=UTF8&qid=1543855906&sr=1-11&keywords=raspberry+pi+3+b%2B)<br>
 [RPi Power Supply (and switch)](https://www.amazon.com/Enokay-Supply-Raspberry-Charger-Adapter/dp/B01MZX466R/ref=sr_1_5?s=electronics&ie=UTF8&qid=1543856951&sr=1-5&keywords=raspberry+pi+power+cable)<br>
@@ -18,6 +18,7 @@ keyboard into a 4 USB port <b>Anker</b> hub which I then plug into the Atolla. I
 You have an open USB port for mouse || a wired mouse of your choice. [Check for RPi compatibility: Link [here](https://elinux.org/RPi_VerifiedPeripherals)]<br>
 Monitor of your choice with HDMI cable. I use this [monitor](https://www.amazon.com/BenQ-Zowie-inch-Gaming-Monitor/dp/B01H5KKRLO/ref=sr_1_2_sspa?s=electronics&ie=UTF8&qid=1543857313&sr=1-2-spons&keywords=benq+gaming+monitor&psc=1): lots of working space is nice to have. Just saying? <br>
 
+SECTION ONE:<br>
 ## Getting Things Set Up!
 Let the FUN begin!<br>
 Grab a coffee, tea, or IPA of choice.
@@ -29,34 +30,35 @@ Yes... you can multi-task!<br>
 So, we want to... and, not necessarily in this order, perform the following tasks;<br>
 1. Download the Raspbian Stretch Zip file. <br>
 You can download [Raspbian Stretch](https://www.raspberrypi.org/downloads/raspbian/) here. (I always select the ZIP file).<br>
-2. Extract(unzip) the Raspbian image '.zip' file onto your computer.<br>
-I'll show how to on both Windows and Mac OS below.
+2. Extract(unzip) the Raspbian image '.zip' file onto a computer.<br>
+I'll show how-to on both Windows and Mac OS below.
 3. Format a microSD Card.<br>
-4. Transfer (write) the newly (so-called,"fresh") Raspbian Stretch file image to the formatted microSD card.<br>
-BEST CHOICE and easiest is [Etcher](https://www.balena.io/etcher/)
+4. Transfer (write) the newly (so-called,"fresh") Raspbian Stretch OS file from a computer to a newly formatted microSD card.<br>
+The BEST CHOICE and easiest image-writer to use is [Etcher](https://www.balena.io/etcher/).
 5. Plug the microSD card with the OS-ie (for my Australian friends) into the Raspberry Pi.
 6. Connect all the external hardware.<br>
 7. Boot it UP! <br>
-
-### Preparing the microSD Card:<br>
-You will need a [micro-SD card](https://www.amazon.com/SanDisk-Extreme-microSDHC-UHS-3-SDSQXAF-032G-GN6MA/dp/B06XWMQ81P/ref=sr_1_11?s=electronics&ie=UTF8&qid=1543857708&sr=1-11&keywords=micro+card+sd+card). (I recommend either 32GB to 64GB.)<br>
-You will also need a [card reader](https://www.amazon.com/gp/product/B01ARAH6O0/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1).<br>
-You will need an <b>image-writing</b> _tool_ on your PC or laptop.
-This tool(software) is used to transfer(write) the new Raspbian file image onto the formatted microSD card that is inserted in the card reader awaiting it's brain... thingy... stuff.<br> 
-* For Windows you can download the <b>Win32 Disk Imager</b> from Sourceforge [here](https://sourceforge.net/projects/win32diskimager/) or you can use <b>Etcher</b>.<br>
-* On a MAC, you have the almighty <b>Terminal</b> which is easy enough. No need to fret, I'll help you out!<br><br>
+## Let's begin.<br>
+### Preparation for microSD card formatting:<br>
+You will need a [micro-SD card](https://www.amazon.com/SanDisk-Extreme-microSDHC-UHS-3-SDSQXAF-032G-GN6MA/dp/B06XWMQ81P/ref=sr_1_11?s=electronics&ie=UTF8&qid=1543857708&sr=1-11&keywords=micro+card+sd+card). (I recommend either a 32GB to 64GB card size.)<br>
+You will need a [card reader](https://www.amazon.com/gp/product/B01ARAH6O0/ref=oh_aui_detailpage_o00_s00?ie=UTF8&psc=1).<br>
+You will need an <b>image-writing</b> software _tool_ on your PC or laptop.
+This tool is used to transfer(write) the new Raspbian file image onto a formatted microSD card that is inserted in the card reader awaiting it's brain... thingy do...  stuff.<br> 
+* For Windows you can download the <b>Win32 Disk Imager</b> from Sourceforge [here](https://sourceforge.net/projects/win32diskimager/).<br>
+*<b>Etcher</b> is also a good open source choice.<br>
+* On the MAC, you can use the <b>Disk Utility</b> application and the <b>Terminal</b> which is easy enough to do the job.<br> (No need to fret, I'll help you out if needed!)<br><br>
 
 ### Formatting the microSD card: <br>
 I recommend the SD Association card formatter. It's very reliable. Does the job every time. With other formatters that I have used, I seem to get error messages popping up more often on read/write issues. (It's just me!)
 
-   * WINDOW USERS: [SD Association](https://www.sdcard.org/downloads/formatter_4/index.html ) Memory Card Formatter for both Mac and Window users. <br>You can also open the Windows <b>File Manager</b> and select the Drive Letter for the USB device. (To make extra sure you are selecting the correct drive letter, just take out the micro-USB card from the card-reader, wait-a-second, or two.. or three, or more, and plug it back in, all the while watching the Drive Letter pop open in the File Manager. (P.S. you will not hurt anything)<br><br>
-[Etcher](https://www.balena.io/etcher/) is a card reader tool that works with Mac OS, Linux and Windows. It is the easiest to use. Does it all. Gets the job done. 
+   * WINDOW USERS: [SD Association](https://www.sdcard.org/downloads/formatter_4/index.html ) Memory Card Formatter for both Mac and Window users. <br>You can also open the Windows <b>File Manager</b> and select the Drive Letter for the USB device. (To make extra sure you are selecting the correct drive letter, just take out the micro-USB card from the card-reader, wait-a-second, or two.. or three, or more, and plug it back in, all the while watching the Drive Letter pop open in the File Manager. (P.S. you will not hurt anything)<br>
+*[Etcher](https://www.balena.io/etcher/) is a card reader tool that works with Mac OS, Linux and Windows. It is the easiest to use. Does it all. Gets the job done. 
 * MAC USERS: <b>Disk Utility</b>.<br>
 Open the **Disk Utility** app by either using the 'Spotlight Search' tool located at the top-right corner of your computer display screen. It's the <b>magnifier icon</b>, OR from; Finder > Application > Utilities > Disk Utility.app.<br>
 1) After opening the Disk Utility plug in your card reader with the inserted microUSB card. You can also insert the microUSB card after inserting the card-reader. Plugging in the card reader will auto-generate an "External" sub-menu in the Disk Utility. Take notice of the 'Device: disk2sl' or whatever is displayed. You will need this later. Write it down.<br>
 2) Another way to check for the USB device name is: 
-<br>click on the <b>Apple-icon,/b> top-left, select <b>'About this Mac'</b>, select </b>'system report'</b>, then under the **Hardware** menu list look for and select the '**USB**'. Look for your Storage Device. It will show capacity, file system, mount point, and MOST IMPORTANTLY the BSD name: disk2s1, or whatever shows up for you.<br>
-3) Another way is to use the Terminal. Open the terminal. Enter $ `df -h`, or $ `lsusb` on the command line and read there.  
+<br>Click on the white <b>Apple-icon</b> at the top-left of the screen and select the <b>'About this Mac'</b>; then select </b>'System Report'</b>, then under the **Hardware** menu list look for and select the '**USB**'. Look for your Storage Device. It will show capacity, file system, mount point, and MOST IMPORTANTLY the <b>BSD</b> name: **disk2s1**, or where your device is located.<br>
+3) Another approach is to use the Terminal. Open the terminal. Enter $ `df -h`, or $ `lsusb` on the command line and read from there.  
 
 4) Format the Disk! Click on 'Erase' and select for the format MS-DOS(FAT32 /or FAT16).<br>
 The **RPi bootloader** has support for reading from _FAT filesystems_ and unable to boot from exFAT filesystem. <br>
